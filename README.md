@@ -3,7 +3,7 @@
 I am a **Full Stack JavaScript Developer** from Morocco 🇲🇦
 
 <!-- Profile Views Badge - This badge tracks views on this specific README page -->
-[![Profile views](https://visitor-badge.glitch.me/badge?page_id=Abdellah252627.Abdellah252627&style=for-the-badge&color=006400)](https://github.com/Abdellah252627)
+[![Profile views](https://visitor-badge.glitch.me/badge?page_id=Abdellah252627.Abdeellah.Dev&style=flat-square&color=006400)](https://github.com/Abdellah252627)
 
 ---
 
@@ -27,7 +27,6 @@ I am a **Full Stack JavaScript Developer** from Morocco 🇲🇦
 
 ## 🛠️ Languages and Tools:
 
-<!-- Badges converted from the table in the user's content to a single line, similar to the reference image -->
 [![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -36,7 +35,7 @@ I am a **Full Stack JavaScript Developer** from Morocco 🇲🇦
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![REST APIs](https://img.shields.io/badge/REST_APIs-00599C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9va2Utd2lkdGg9IjIiIHN0cm9va2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFwaSI+PHBhdGggZD0iTTEyIDJjNS41MiAwIDEwIDQuNDggMTAgMTBzLTQuNDggMTAtMTAgMTAtMTAtNC40OC0xMC0xMCA0LjQ4LTEwIDEwLTEweiIvPjxwYXRoIGQ9Ik0xMiA2djEyIi8+PHBhdGg+PC9wYXRoPjxwYXRoIGQ9Ik0xNy41MzYgMTcuNTM2bC0xLjQxNC0xLjQxNCIvPjxwYXRoIGQ9Ik0xOCAxMkg2Ii8+PHBhdGggZD0iTTIyIDEybC00IDQiLz48cGF0aCBkPSJNMjIgMTJsLTQtNCIvPjwvZz4KPC9zdmc+Cg==&label=REST%20APIs)](https://en.wikipedia.org/wiki/Representational_state_transfer)
+[![REST APIs](https://img.shields.io/badge/REST_APIs-00599C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9va2Utd2lkdGg9IjIiIHN0cm9va2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFwaSI+PHBhdGggZD0iTTEyIDJjNS41MiAwIDEwIDQuNDggMTAgMTBzLTQuNDggMTAtMTAgMTAtMTAtNC40OC0xMC0xMCA0LjQ4LTEwIDEwLTEweiIvPjxwYXRoIGQ9Ik0xMiA2djEyIi8+PHBhdGggZD0iTTYuNDY0IDYuNDY0bDEuNDE0IDEuNDE0Ii8+PHBhdGggZD0iTTE3LjUzNiAxNy41MzZsLTEuNDE0LTEuNDE0Ii8+PHBhdGggZD0iTTE4IDEySDYiLz48cGF0aCBkPSJNMjIgMTJsLTQgNCIvPjxwYXRoIGQ9Ik0yMiAxMmwtNC00Ii8+PC9zdmc+Cg==&label=REST%20APIs)](https://en.wikipedia.org/wiki/Representational_state_transfer)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
 ---
@@ -45,10 +44,8 @@ I am a **Full Stack JavaScript Developer** from Morocco 🇲🇦
 
 <div align="center">
   
-  <!-- GitHub Stats Card -->
   [![Abdellah's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abdellah252627&show_icons=true&theme=radical&hide_border=true&locale=ar)](https://github.com/Abdellah252627)
   
-  <!-- Top Languages Card -->
   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdellah252627&layout=compact&theme=radical&hide_border=true&locale=ar)](https://github.com/Abdellah252627)
   
 </div>
