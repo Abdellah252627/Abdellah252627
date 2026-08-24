@@ -7,7 +7,7 @@
 I build practical, scalable web applications for real-world businesses — from e-commerce and booking platforms to dashboards and productivity tools.
 
 <p>
-  <a href="https://abdellah252627.github.io/Abdeellah.Dev/"><img src="https://img.shields.io/badge/Portfolio-Abdellah.Dev-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://abdullahdev-scaoh9kn.manus.space/"><img src="https://img.shields.io/badge/Portfolio-Abdellah.Dev-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:abdellhweb@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
@@ -83,7 +83,7 @@ If you’re working on a web product, need a full-stack developer, or want to co
 
 - **Email:** [abdellhweb@gmail.com](mailto:abdellhweb@gmail.com)
 - **LinkedIn:** [Abdellah Mouhamiti](https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/)
-- **Portfolio:** [abdellah252627.github.io/Abdeellah.Dev](https://abdellah252627.github.io/Abdeellah.Dev/)
+- **Portfolio:** [abdellah252627.github.io/Abdeellah.Dev](https://abdullahdev-scaoh9kn.manus.space/)
 
 <div align="center">
 
