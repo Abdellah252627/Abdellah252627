@@ -1,97 +1,92 @@
-# Hi 👋, I'm Abdellah Mouhmiti
-
-I am a **Full Stack JavaScript Developer** from Morocco 🇲🇦
-
-<!-- Profile Views Badge - This badge tracks views on this specific README page -->
-[![Profile views](https://visitor-badge.glitch.me/badge?page_id=Abdellah252627.Abdeellah.Dev&style=flat-square&color=006400)](https://github.com/Abdellah252627)
-
----
-
-## 📌 Status & Quick Links
-
-*   **Currently Working On:** Developing and maintaining various **booking applications**, **e-commerce stores**, and complex **management/productivity dashboards** for SMEs.
-*   **Specializing In:** The **MERN Stack** (MongoDB, Express.js, React, Node.js).
-*   **Learning:** Deepening my understanding of project **Architecture**, **Testing**, and **Performance** optimization.
-*   **How to Reach Me:** [abdellhweb@gmail.com](mailto:abdellhweb@gmail.com)
-*   **My Website:** [Abdellah.Dev](https://abdellah252627.github.io/Abdeellah.Dev/)
-
----
-
-## 🔗 Connect with me:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://abdellah252627.github.io/Abdeellah.Dev/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdellhweb@gmail.com)
-
----
-
-## 🛠️ Languages and Tools:
-
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![REST APIs](https://img.shields.io/badge/REST_APIs-00599C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9va2Utd2lkdGg9IjIiIHN0cm9va2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWFwaSI+PHBhdGggZD0iTTEyIDJjNS41MiAwIDEwIDQuNDggMTAgMTBzLTQuNDggMTAtMTAgMTAtMTAtNC40OC0xMC0xMCA0LjQ4LTEwIDEwLTEweiIvPjxwYXRoIGQ9Ik0xMiA2djEyIi8+PHBhdGggZD0iTTYuNDY0IDYuNDY0bDEuNDE0IDEuNDE0Ii8+PHBhdGggZD0iTTE3LjUzNiAxNy41MzZsLTEuNDE0LTEuNDE0Ii8+PHBhdGggZD0iTTE4IDEySDYiLz48cGF0aCBkPSJNMjIgMTJsLTQgNCIvPjxwYXRoIGQ9Ik0yMiAxMmwtNC00Ii8+PC9zdmc+Cg==&label=REST%20APIs)](https://en.wikipedia.org/wiki/Representational_state_transfer)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
----
-
-## 📊 GitHub Stats:
-
 <div align="center">
-  
-  [![Abdellah's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abdellah252627&show_icons=true&theme=radical&hide_border=true&locale=ar)](https://github.com/Abdellah252627)
-  
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdellah252627&layout=compact&theme=radical&hide_border=true&locale=ar)](https://github.com/Abdellah252627)
-  
+
+# 👋 Hi, I'm Abdellah Mouhmiti
+
+### Full-Stack JavaScript Developer · MERN Stack · Morocco 🇲🇦
+
+I build practical, scalable web applications for real-world businesses — from e-commerce and booking platforms to dashboards and productivity tools.
+
+<p>
+  <a href="https://abdellah252627.github.io/Abdeellah.Dev/"><img src="https://img.shields.io/badge/Portfolio-Abdellah.Dev-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:abdellhweb@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 </div>
 
 ---
 
-## 💬 Random Quote:
+## About Me
 
-> «اسعَ لبناء أشياء تُحدِث فرقًا!» — Abdellah Mouhmiti
+I’m a freelance **Full-Stack JavaScript Developer** focused on building clean, responsive, and maintainable digital products. My main experience is with the **MERN stack**, and I enjoy turning business requirements into reliable user experiences, APIs, admin panels, and complete web platforms.
 
----
+I care about clear architecture, responsive interfaces, performance, and code that remains easy to understand as a project grows.
 
-## 📚 Detailed Overview
+## What I’m Working On
 
-### 🌍 About Me
+| Area | Current focus |
+| --- | --- |
+| Product development | E-commerce stores, booking applications, and management dashboards |
+| Engineering | Scalable project architecture, reusable components, and REST APIs |
+| Quality | Testing, performance optimization, and clean-code practices |
+| Career | Freelance and remote opportunities in full-stack web development |
 
-I'm Abdellah Mouhmiti, a dedicated **Full Stack JavaScript Developer** from Morocco 🇲🇦, currently working as a full-time freelancer.
+## Featured Projects
 
-With **~3 years of experience** in web development, I specialize in building end-to-end web applications, particularly high-performance **e-commerce platforms**, **booking systems**, and advanced **CMS/Admin panels**. My expertise lies in the **MERN Stack** (MongoDB, Express.js, React, Node.js).
+### 🛒 [DailyBasket](https://github.com/Abdellah252627/DailyBasket)
+A modern grocery shopping platform with authentication, product categories, cart management, inventory tracking, and a responsive shopping experience.
 
-I have a strong foundation in **Machine Learning** concepts, which I leverage to build data-aware and intelligent applications. My focus is always on practical implementation, excellent **Developer Experience (DX)**, and delivering scalable solutions that meet real business needs.
+### 🏨 [Hotel](https://github.com/Abdellah252627/Hotel)
+A hotel booking application with modern UI, filtering, payment-oriented flows, and loyalty-program functionality.
 
-When I'm not coding, I enjoy:
-*   Playing video games 🎮
-*   Watching Anime ⛩️
-*   Traveling ✈️
+### 🧠 [InsightBot](https://github.com/Abdellah252627/InsightBot)
+An intelligent e-commerce assistant concept focused on product discovery, multilingual conversations, and AI-powered recommendations.
 
-### 🚀 What I'm Working On
+### 📊 [Dashboard-Admini-Panel](https://github.com/Abdellah252627/Dashboard-Admini-Panel)
+A multilingual and direction-aware admin dashboard designed for managing data through a modern, dynamic interface.
 
-*   **Current Projects:** Developing and maintaining various **booking applications**, **e-commerce stores**, and complex **management/productivity dashboards** for small and medium-sized businesses.
-*   **Seeking:** Remote job and freelance opportunities, particularly focused on building new **Web Applications** and **Admin Panels**.
+### ✍️ [StackFlow-Blooger](https://github.com/Abdellah252627/StackFlow-Blooger)
+A contemporary technical blogging platform with a polished Glassmorphism-inspired interface and responsive web experience.
 
-### 💡 What I'm Learning
+### 💰 [Monthly-Budget-Tracker](https://github.com/Abdellah252627/Monthly-Budget-Tracker)
+A simple React application for tracking monthly income and expenses without requiring an account.
 
-I am continuously focused on improving the quality and performance of my work:
-*   **Architecture:** Deepening my understanding of project structure and scalable design patterns.
-*   **Testing:** Implementing robust testing strategies to ensure reliability.
-*   **Performance:** Optimizing frontend performance and user experience (UX).
-*   **Best Practices:** Adopting the latest best practices and clean code principles within the MERN ecosystem.
+> Explore all of my projects from the [repositories tab](https://github.com/Abdellah252627?tab=repositories).
 
-***
+## Tech Stack
 
-### 📬 How to Reach Me
+<div align="center">
 
-| Platform | Link |
-| :--- | :--- |
-| **Email** | `abdellhweb@gmail.com` |
-| **LinkedIn** | [Abdellah Mouhamiti](https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/) |
-| **Portfolio** | [Abdellah.Dev](https://abdellah252627.github.io/Abdeellah.Dev/)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=ffffff)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=ffffff)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=ffffff)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=ffffff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=ffffff)
+![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abdellah252627&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="Abdellah's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdellah252627&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top languages" />
+</div>
+
+## Let’s Connect
+
+If you’re working on a web product, need a full-stack developer, or want to collaborate on an interesting idea, feel free to reach out.
+
+- **Email:** [abdellhweb@gmail.com](mailto:abdellhweb@gmail.com)
+- **LinkedIn:** [Abdellah Mouhamiti](https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/)
+- **Portfolio:** [abdellah252627.github.io/Abdeellah.Dev](https://abdellah252627.github.io/Abdeellah.Dev/)
+
+<div align="center">
+
+### Building useful products, one commit at a time.
+
+</div>
