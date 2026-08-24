@@ -83,7 +83,7 @@ If you’re working on a web product, need a full-stack developer, or want to co
 
 - **Email:** [abdellhweb@gmail.com](mailto:abdellhweb@gmail.com)
 - **LinkedIn:** [Abdellah Mouhamiti](https://www.linkedin.com/in/abdellah-mouhamiti-7628b4331/)
-- **Portfolio:** [abdellah252627.github.io/Abdeellah.Dev](https://abdullahdev-scaoh9kn.manus.space/)
+- **Portfolio:** [abdullahdev-scaoh9kn.manus.space](https://abdullahdev-scaoh9kn.manus.space/)
 
 <div align="center">
 
